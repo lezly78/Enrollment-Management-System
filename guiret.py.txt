@@ -1,0 +1,27 @@
+input
+name = input("Enter your name: ")
+math = float(input("Enter your Math grade: "))
+science = float(input("Enter your Science grade: "))
+english = float(input("Enter your English grade: "))
+
+average = (math + science + english) / 3
+if average >= 75:
+    status = "Congratulations! You passed the semester. But you need to re-enroll English subject"
+else:
+    status = "Sorry, You Failed the semester"
+
+print("\nStudent Name:", name)
+print("Average Grade:", round(average, 2))
+print("Status:", status)
+
+output
+Enter your name: Lezly
+Enter your Math grade: 99
+Enter your Science grade: 92
+Enter your English grade: 74
+
+Student Name: Lezly
+Average Grade: 88.33
+Status: Congratulations! You passed the semester. But you need to re-enroll English subject
+
+=== Code Execution Successful ===
